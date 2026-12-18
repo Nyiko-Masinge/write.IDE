@@ -1,0 +1,3 @@
+# Physical tablet checks (not run)
+
+Use Expo Go on an iPad and an Android tablet. Open the workspace in portrait and landscape, with left- and right-handed settings. Draw long lines and small symbols with a supported stylus; check smoothness, latency, line joins and scroll growth. Once stylus input is observed, rest fingers/palm while drawing and verify fingers only pan or zoom. Enable finger writing and verify drawing works. Exercise pen, eraser, undo, redo, clear, zoom, two-finger scroll, ruled lines and indentation guides. Close/reopen app and verify autosave. Record device, OS, Expo Go version, observed issues and pass/fail before declaring Phase 1 complete.
